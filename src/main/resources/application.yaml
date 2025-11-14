@@ -1,0 +1,7 @@
+pdnd:
+  api:
+    base-url: "<Base-Url>"
+  reason: "Interoperabilità telematica prevista dalle specifiche tecniche di cui all'art.5 dell'allegato al Decreto n. 288 del 03/12/2021"
+  finality: "finality"
+  csvPath: "classpath:fruition-requests.csv"
+  riskAnalysisPath: "classpath:risk-analysis-seed.json"

@@ -1,0 +1,59 @@
+{
+  "version": "3.0",
+  "answers": {
+    "purpose": [
+      "OTHER"
+    ],
+    "otherPurpose": [
+      "Per finalità isituzionali, connesse alla lavorazione / gestione delle pratiche SUAP "
+    ],
+    "personalDataTypes": [
+      "WITH_IDENTIFYING_DATA"
+    ],
+    "legalBasis": [
+      "PUBLIC_INTEREST"
+    ],
+    "legalBasisPublicInterest": [
+      "ADMINISTRATIVE_ACT"
+    ],
+    "administrativeActText": [
+      "Decreto n. 288 del 03/12/2021"
+    ],
+    "knowsDataQuantity": [
+      "NO"
+    ],
+    "deliveryMethod": [
+      "CLEARTEXT"
+    ],
+    "policyProvided": [
+      "YES"
+    ],
+    "confirmPricipleIntegrityAndDiscretion": [
+      "true"
+    ],
+    "doneDpia": [
+      "YES"
+    ],
+    "confirmedDoneDpia": [
+      "NO"
+    ],
+    "dataDownload": [
+      "YES"
+    ],
+    "confirmDataRetentionPeriod": [
+      "true"
+    ],
+    "purposePursuit": [
+      "MERE_CORRECTNESS"
+    ],
+    "checkedExistenceMereCorrectnessInteropCatalogue": [
+      "true"
+    ],
+    "usesThirdPartyData": [
+      "NO"
+    ],
+    "declarationConfirmGDPR": [
+      "true"
+    ]
+  }
+}
